@@ -1,6 +1,6 @@
-# Hi, I'm Dave 👋
+# Hi, I'm DaveD
 
-Network Engineer focused on **network automation**, **source-of-truth driven infrastructure**, and **practical CLI tooling** for Cisco and enterprise environments.
+Over worked, Over caffeinated Network Engineer focused on **network automation**, **source-of-truth driven infrastructure**, and **practical CLI tooling** for Cisco and enterprise environments.
 
 ---
 
